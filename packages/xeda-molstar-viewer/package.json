@@ -13,7 +13,7 @@
   "author": "LXYan2333",
   "license": "LGPL-3.0-or-later",
   "dependencies": {
-    "molstar": "^3.42.0"
+    "molstar": "^3.45.0"
   },
   "repository": {
     "type": "git",
