@@ -15,7 +15,7 @@
     "@types/node": "^20.9.0",
     "shx": "^0.3.4",
     "typescript": "^5.0.2",
-    "vite": "^4.5.1"
+    "vite": "^6.4.5"
   },
   "author": "LXYan2333",
   "license": "LGPL-3.0-or-later",
